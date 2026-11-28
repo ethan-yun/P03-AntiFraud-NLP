@@ -1,0 +1,32 @@
+{
+  "checkpoint": "C:\\Users\\12592\\Documents\\deepseek-harness\\default-workspace\\P03_AntiFraud_NLP\\ckpt\\textcnn_clean.pt",
+  "data": "data/test_adv_medium.jsonl",
+  "metrics": {
+    "accuracy": 0.979328165374677,
+    "precision": 0.9655172413793104,
+    "recall": 0.865979381443299,
+    "f1": 0.9130434782608695,
+    "tp": 84,
+    "fp": 3,
+    "fn": 13,
+    "tn": 674,
+    "n": 774
+  },
+  "asr": {
+    "n_fraud": 97,
+    "n_evaded": 13,
+    "asr": 0.13402061855670103
+  },
+  "clean_metrics": {
+    "accuracy": 0.9844961240310077,
+    "precision": 0.956989247311828,
+    "recall": 0.9175257731958762,
+    "f1": 0.9368421052631579,
+    "tp": 89,
+    "fp": 4,
+    "fn": 8,
+    "tn": 673,
+    "n": 774
+  },
+  "rdr": 0.0254030288226674
+}

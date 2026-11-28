@@ -1,0 +1,32 @@
+{
+  "checkpoint": "ckpt/distilbert_adv.pt",
+  "data": "data/test_adv_low.jsonl",
+  "metrics": {
+    "accuracy": 0.9896640826873385,
+    "precision": 0.9587628865979382,
+    "recall": 0.9587628865979382,
+    "f1": 0.9587628865979382,
+    "tp": 93,
+    "fp": 4,
+    "fn": 4,
+    "tn": 673,
+    "n": 774
+  },
+  "asr": {
+    "n_fraud": 97,
+    "n_evaded": 4,
+    "asr": 0.041237113402061855
+  },
+  "clean_metrics": {
+    "accuracy": 0.9896640826873385,
+    "precision": 0.9587628865979382,
+    "recall": 0.9587628865979382,
+    "f1": 0.9587628865979382,
+    "tp": 93,
+    "fp": 4,
+    "fn": 4,
+    "tn": 673,
+    "n": 774
+  },
+  "rdr": 0.0
+}

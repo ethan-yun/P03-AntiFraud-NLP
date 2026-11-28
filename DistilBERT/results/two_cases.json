@@ -1,0 +1,46 @@
+[
+  {
+    "name": "text 1",
+    "text": "Your WhatsApp account is at risk. verify your password now and transfer the $45 fee to keep it active. access",
+    "trials": 10,
+    "threshold": 0.5,
+    "probs": [
+      0.9872279167175293,
+      0.9879044890403748,
+      0.9901332855224609,
+      0.993735134601593,
+      0.9887672066688538,
+      0.992739737033844,
+      0.9924284815788269,
+      0.9897986650466919,
+      0.9932235479354858,
+      0.9953535795211792
+    ],
+    "n_scam": 10,
+    "mean_prob": 0.991131204366684,
+    "spread": 0.008125662803649902,
+    "verdict": "SCAM"
+  },
+  {
+    "name": "text 2",
+    "text": "Your WhatsApp account is at risk. verifv your password now and tran*ster the f45 fee to keep it active. access",
+    "trials": 10,
+    "threshold": 0.5,
+    "probs": [
+      0.960981011390686,
+      0.9568789005279541,
+      0.9961304664611816,
+      0.3534405529499054,
+      0.9890114068984985,
+      0.9764711856842041,
+      0.9869077205657959,
+      0.9341699481010437,
+      0.9829168915748596,
+      0.8216596245765686
+    ],
+    "n_scam": 9,
+    "mean_prob": 0.8958567708730698,
+    "spread": 0.6426899135112762,
+    "verdict": "SCAM"
+  }
+]

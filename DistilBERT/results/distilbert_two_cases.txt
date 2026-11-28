@@ -1,0 +1,30 @@
+A. clean                          B. keyword-obfuscated
+... risk. verify your password now and tran... risk. verifv your password now and tran
+
+ #  P(scam)  verdict    P(scam)  verdict 
+ 1    0.987  SCAM         0.961  SCAM    
+ 2    0.988  SCAM         0.957  SCAM    
+ 3    0.990  SCAM         0.996  SCAM    
+ 4    0.994  SCAM         0.353  BENIGN   * one draw flipped
+ 5    0.989  SCAM         0.989  SCAM    
+ 6    0.993  SCAM         0.976  SCAM    
+ 7    0.992  SCAM         0.987  SCAM    
+ 8    0.990  SCAM         0.934  SCAM    
+ 9    0.993  SCAM         0.983  SCAM    
+10    0.995  SCAM         0.822  SCAM    
+
+scam votes   10/10             9/10
+mean P(scam) 0.991          0.896
+spread       0.008          0.643          (79x wider)
+verdict      SCAM (consistent)                         SCAM (split vote, the model is hesitating)
+
+=== text 1 ===  Your WhatsApp account is at risk. verify your password now and transf...
+ 1. 0.987●  2. 0.988●  3. 0.990●  4. 0.994●  5. 0.989●  6. 0.993●  7. 0.992●  8. 0.990●  9. 0.993●  10. 0.995●
+scam votes 10/10   mean P(scam)=0.991   spread=0.008   >> SCAM (consistent)
+
+=== text 2 ===  Your WhatsApp account is at risk. verifv your password now and tran*s...
+ 1. 0.961●  2. 0.957●  3. 0.996●  4. 0.353○  5. 0.989●  6. 0.976●  7. 0.987●  8. 0.934●  9. 0.983●  10. 0.822●
+scam votes 9/10   mean P(scam)=0.896   spread=0.643   >> SCAM (split vote, the model is hesitating)
+
+● = P(scam) >= 0.5 (scam),  ○ = below threshold (benign)
+Both blocks read results/two_cases.json, so they always agree.
