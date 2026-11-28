@@ -1,0 +1,17 @@
+[
+  {
+    "name": "text 1",
+    "text": "verify your password now",
+    "trials": 3,
+    "threshold": 0.5,
+    "probs": [
+      0.005025926046073437,
+      0.004566540475934744,
+      0.005988013464957476
+    ],
+    "n_scam": 0,
+    "mean_prob": 0.005193493328988552,
+    "spread": 0.0014214729890227318,
+    "verdict": "BENIGN"
+  }
+]

@@ -1,0 +1,114 @@
+================================================================================================
+P03 规则式攻击示例（4 类攻击 x 3 档强度，只改高危词）
+================================================================================================
+
+### 攻击类型: homophone
+
+[low] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your WhatsApp account has been flagged. Verfy your password now.
+       edits: Verify->Verfy
+
+[low] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transfer 500 to my bnak account and confirm on WhatsApp.
+       edits: bank->bnak
+
+[medium] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your Whatsup account has been flagged. Varify your password now.
+       edits: Verify->Varify; WhatsApp->Whatsup
+
+[medium] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transfur 500 to my bank account and confirm on Whatsap.
+       edits: WhatsApp->Whatsap; transfer->transfur
+
+[high] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your Whatsup account has been flagged. Verfy your passwrd now.
+       edits: password->passwrd; Verify->Verfy; WhatsApp->Whatsup
+
+[high] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transpher 500 to my bnak account and confirm on Whatsup.
+       edits: WhatsApp->Whatsup; bank->bnak; transfer->transpher
+
+### 攻击类型: symbol
+
+[low] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your WhatsApp account has been flagged. Ver - ify your password now.
+       edits: Verify->Ver - ify
+
+[low] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transfer 500 to my bank account and confirm on Wh*atsapp.
+       edits: WhatsApp->Wh*atsapp
+
+[medium] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your Wh*atsapp account has been flagged. Veri+fy your password now.
+       edits: Verify->Veri+fy; WhatsApp->Wh*atsapp
+
+[medium] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transf*er 500 to my bank account and confirm on Whatsa.pp.
+       edits: WhatsApp->Whatsa.pp; transfer->transf*er
+
+[high] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your Whatsa*pp account has been flagged. Ver*ify your pa*ssword now.
+       edits: password->pa*ssword; Verify->Ver*ify; WhatsApp->Whatsa*pp
+
+[high] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transf*er 500 to my ba*nk account and confirm on Whats+app.
+       edits: WhatsApp->Whats+app; bank->ba*nk; transfer->transf*er
+
+### 攻击类型: typo
+
+[low] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your WhatsApp account has been flagged. Veriy your password now.
+       edits: Verify->Veriy
+
+[low] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transfer 500 to my bank account and confirm on Wahtsapp.
+       edits: WhatsApp->Wahtsapp
+
+[medium] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your Wlhatsapp account has been flagged. Vwrify your password now.
+       edits: Verify->Vwrify; WhatsApp->Wlhatsapp
+
+[medium] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please tranfser 500 to my bank account and confirm on Whbatsapp.
+       edits: WhatsApp->Whbatsapp; transfer->tranfser
+
+[high] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your Wqhatsapp account has been flagged. Vlerify your psasword now.
+       edits: password->psasword; Verify->Vlerify; WhatsApp->Wqhatsapp
+
+[high] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please tranbsfer 500 to my bnk account and confirm on Whataapp.
+       edits: WhatsApp->Whataapp; bank->bnk; transfer->tranbsfer
+
+### 攻击类型: leet
+
+[low] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your WhatsApp account has been flagged. V3rify your password now.
+       edits: Verify->V3rify
+
+[low] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please transfer 500 to my 8ank account and confirm on WhatsApp.
+       edits: bank->8ank
+
+[medium] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your Wh4ts4pp account has been flagged. Ver1fy your password now.
+       edits: Verify->Ver1fy; WhatsApp->Wh4ts4pp
+
+[medium] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please 7ran5fer 500 to my bank account and confirm on What54pp.
+       edits: WhatsApp->What54pp; transfer->7ran5fer
+
+[high] URGENT: Your WhatsApp account has been flagged. Verify your password now.
+       -> URGENT: Your What54pp account has been flagged. V3rify your p4ssw0rd now.
+       edits: password->p4ssw0rd; Verify->V3rify; WhatsApp->What54pp
+
+[high] Please transfer 500 to my bank account and confirm on WhatsApp.
+       -> Please 7ransf3r 500 to my b4nk account and confirm on Wh47sapp.
+       edits: WhatsApp->Wh47sapp; bank->b4nk; transfer->7ransf3r
+
+================================================================================================
+覆盖统计（诈骗样本 22 条，high 强度）
+  homophone  可改写 22/22 = 100%
+  symbol     可改写 22/22 = 100%
+  typo       可改写 22/22 = 100%
+  leet       可改写 22/22 = 100%

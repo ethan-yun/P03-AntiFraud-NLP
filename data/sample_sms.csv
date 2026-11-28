@@ -1,0 +1,45 @@
+id,text,label
+f01,"URGENT: Your WhatsApp account has been flagged. Verify your password now at http://wa-secure.top",1
+f02,"Dear customer, a transfer of 850 dollars is pending on your bank account. Verify it on WhatsApp: +1 555 0192",1
+f03,"WhatsApp security team: someone requested your password. Reply with the code to block the transfer.",1
+f04,"Your bank card is blocked. Send your password and transfer details on WhatsApp to restore access.",1
+f05,"Congratulations! You won 5000 dollars. Verify your bank details on WhatsApp to receive the transfer.",1
+f06,"Hi mum, my phone broke, this is my new WhatsApp. Please transfer 300 to my bank account quickly.",1
+f07,"Final notice: verify your WhatsApp login or your bank account will be suspended today.",1
+f08,"Security alert: unusual transfer detected. Confirm your password via WhatsApp support now.",1
+f09,"You have 1 unread voicemail. Verify your WhatsApp number and bank PIN at wa-verify.com",1
+f10,"Our records show your WhatsApp password expired. Reply VERIFY to keep your bank transfer active.",1
+f11,"Claim your refund: verify bank account on WhatsApp, transfer fee only 9.99 dollars, urgent.",1
+f12,"This is your bank fraud team. Transfer funds to a safe account and confirm on WhatsApp immediately.",1
+f13,"New WhatsApp policy: verify your identity with your bank password within 24 hours or lose access.",1
+f14,"We detected 2 failed logins on your WhatsApp. Reset password and verify bank transfer now.",1
+f15,"Loan approved! Verify your bank details on WhatsApp and receive the transfer in 10 minutes.",1
+f16,"Your parcel is held. Pay the transfer fee via WhatsApp and verify your bank password.",1
+f17,"Account suspended: click the link, verify WhatsApp code, then transfer the balance to this bank.",1
+f18,"Hello, I am from WhatsApp support. Please send your password to verify this bank transfer.",1
+f19,"Your salary transfer failed. Verify bank account details on WhatsApp to release payment.",1
+f20,"Act now: your bank transfer of 1200 dollars is on hold. Confirm password on WhatsApp: wa-help.net",1
+f21,"Invest 50 dollars today, double your bank transfer tomorrow. Contact us on WhatsApp to verify.",1
+f22,"Warning: your WhatsApp will be deleted. Verify account with bank password immediately.",1
+b01,"Hey, are we still meeting for lunch at 12?",0
+b02,"Your parcel has been delivered to the front desk.",0
+b03,"Reminder: dentist appointment tomorrow at 3pm.",0
+b04,"Can you send me the lecture slides from today?",0
+b05,"Happy birthday! Hope you have a great day.",0
+b06,"The group project meeting moved to Thursday 4pm, room C0412.",0
+b07,"I will be 10 minutes late, traffic is bad.",0
+b08,"Thanks for the notes, really helpful.",0
+b09,"Your Netflix subscription renews on the 12th.",0
+b10,"Please find attached the invoice for last month hosting.",0
+b11,"Mum, I will call you after class.",0
+b12,"Do you want to grab coffee before the lecture?",0
+b13,"The train to Central is delayed by 15 minutes.",0
+b14,"Your order 4821 has shipped and arrives Friday.",0
+b15,"Reminder: submit your assignment before 11:59pm.",0
+b16,"Sorry, I missed your call. Everything ok?",0
+b17,"We are watching a movie tonight, want to join?",0
+b18,"Your flight check-in opens 24 hours before departure.",0
+b19,"Can you review my draft when you have time?",0
+b20,"The wifi password for the lab is on the whiteboard.",0
+b21,"I transferred the files to the shared drive.",0
+b22,"Let us meet at the bank cafeteria at 1pm.",0
